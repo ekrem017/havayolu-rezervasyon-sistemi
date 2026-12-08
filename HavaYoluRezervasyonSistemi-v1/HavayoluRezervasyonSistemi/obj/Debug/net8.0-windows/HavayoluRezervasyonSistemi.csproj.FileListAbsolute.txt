@@ -1,0 +1,16 @@
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\bin\Debug\net8.0-windows\HavayoluRezervasyonSistemi.exe
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\bin\Debug\net8.0-windows\HavayoluRezervasyonSistemi.deps.json
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\bin\Debug\net8.0-windows\HavayoluRezervasyonSistemi.runtimeconfig.json
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\bin\Debug\net8.0-windows\HavayoluRezervasyonSistemi.runtimeconfig.dev.json
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\bin\Debug\net8.0-windows\HavayoluRezervasyonSistemi.dll
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\bin\Debug\net8.0-windows\HavayoluRezervasyonSistemi.pdb
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\HavayoluRezervasyonSistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\HavayoluRezervasyonSistemi.AssemblyInfoInputs.cache
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\HavayoluRezervasyonSistemi.AssemblyInfo.cs
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\HavayoluRezervasyonSistemi.csproj.CoreCompileInputs.cache
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\HavayoluRezervasyonSistemi.dll
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\refint\HavayoluRezervasyonSistemi.dll
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\HavayoluRezervasyonSistemi.pdb
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\HavayoluRezervasyonSistemi.genruntimeconfig.cache
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\ref\HavayoluRezervasyonSistemi.dll
+C:\Users\Kullanici\Desktop\HavaYoluRezervasyonSistemi\HavayoluRezervasyonSistemi\obj\Debug\net8.0-windows\Havayolu.D9FEEF95.Up2Date
